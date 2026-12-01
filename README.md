@@ -18,3 +18,19 @@ python -m venv .venv && source .venv/bin/activate
 pip install pytest
 cd mocks/mock-04 && pytest
 ```
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/rushilshah11/interview-prep/tree/master/0217-contains-duplicate) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/rushilshah11/interview-prep/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/rushilshah11/interview-prep/tree/master/0217-contains-duplicate) |
+<!---LeetCode Topics End-->
