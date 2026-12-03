@@ -11,9 +11,9 @@ class Solution:
                     if tile in rows[r] or tile in cols[c] or tile in boxes[(r//3, c//3)]:
                         return False
                     
-                    rows[r].add(board[r][c])
-                    cols[c].add(board[r][c])
-                    boxes[(r//3, c//3)].add(board[r][c])
+                    rows[r].add(tile)
+                    cols[c].add(tile)
+                    boxes[(r//3, c//3)].add(tile)
         
         return True
 
